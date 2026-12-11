@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -93.6 855.6799999999998 483.6" width="855.6799999999998" height="483.6">
+<rect x="-20" y="-93.6" width="855.6799999999998" height="483.6" fill="#ffffff" />
+<path d="M 370 185.0 L 500 25.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 370 185.0 L 500 105.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 370 185.0 L 500 185.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 370 185.0 L 500 265.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 370 185.0 L 500 345.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 160 185.0 L 250 185.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<ellipse cx="80.0" cy="185.0" rx="80.0" ry="25.0" fill="#0B4F6C" stroke="#0B4F6C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="160.0" width="120" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="0.0" width="120" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="80.0" width="260.9599999999999" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="160.0" width="315.6799999999999" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="240.0" width="219.03999999999994" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="320.0" width="159.52" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<text x="226.99999999999997" y="-48.4" font-size="24" fill="#0B4F6C" text-anchor="start" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">Mapa mental do capítulo 14</text>
+<text x="80.0" y="191.3" font-size="18" fill="#FFFFFF" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">main</text>
+<text x="310.0" y="190.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">Importar</text>
+<text x="560.0" y="30.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">os.Open</text>
+<text x="630.48" y="110.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">csv.NewReader -&gt; linhas</text>
+<text x="657.8399999999999" y="190.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">para cada linha: strconv.Atoi</text>
+<text x="609.52" y="270.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">json.MarshalIndent</text>
+<text x="579.76" y="350.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">os.WriteFile</text>
+</svg>

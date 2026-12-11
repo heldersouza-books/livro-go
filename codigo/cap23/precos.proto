@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package precos;
+
+option go_package = "./precospb";
+
+service Precos {
+  rpc Consultar(ConsultaPreco) returns (RespostaPreco);
+}
+
+message ConsultaPreco {
+  string produto = 1;
+}
+
+message RespostaPreco {
+  float valor = 2;
+  string moeda = 3;
+}

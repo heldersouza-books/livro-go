@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -93.6 754.7199999999999 483.6" width="754.7199999999999" height="483.6">
+<rect x="-20" y="-93.6" width="754.7199999999999" height="483.6" fill="#ffffff" />
+<path d="M 434.48 25.0 L 500.0 25.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 160 185.0 L 250 25.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 464.7199999999999 105.0 L 500.0 105.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 160 185.0 L 250 105.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 160 185.0 L 250 185.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 160 185.0 L 250 265.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 160 185.0 L 250 345.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<ellipse cx="80.0" cy="185.0" rx="80.0" ry="25.0" fill="#0B4F6C" stroke="#0B4F6C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="0.0" width="184.48" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="0.0" width="144.8" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="80.0" width="214.71999999999994" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="80.0" width="214.71999999999994" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="160.0" width="184.95999999999998" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="240.0" width="129.76" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="320.0" width="244.4799999999999" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<text x="176.52" y="-48.4" font-size="24" fill="#0B4F6C" text-anchor="start" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">Mapa mental do capítulo 35</text>
+<text x="80.0" y="191.3" font-size="18" fill="#FFFFFF" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">Gateway</text>
+<text x="342.24" y="30.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">middleware rate</text>
+<text x="572.4" y="30.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">permitir ou</text>
+<text x="357.35999999999996" y="110.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">handler /processar</text>
+<text x="607.36" y="110.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">respeita r.Context</text>
+<text x="342.48" y="190.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">http.Server com</text>
+<text x="314.88" y="270.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">os/signal</text>
+<text x="372.23999999999995" y="350.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">backpressure: channel</text>
+</svg>

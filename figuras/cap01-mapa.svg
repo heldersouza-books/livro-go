@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -93.6 730.0799999999999 563.6" width="730.0799999999999" height="563.6">
+<rect x="-20" y="-93.6" width="730.0799999999999" height="563.6" fill="#ffffff" />
+<path d="M 385.36 65.0 L 500.0 25.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 385.36 65.0 L 500.0 105.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 220.53999999999996 225.0 L 250.0 65.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 220.53999999999996 225.0 L 250.0 185.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 490.6399999999999 305.0 L 500.0 265.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 490.6399999999999 305.0 L 500.0 345.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 220.53999999999996 225.0 L 250.0 305.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 220.53999999999996 225.0 L 250.0 425.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<ellipse cx="110.26999999999998" cy="225.0" rx="110.26999999999998" ry="25.0" fill="#0B4F6C" stroke="#0B4F6C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="40.0" width="135.36" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="0.0" width="120" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="80.0" width="120" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="160.0" width="191.03999999999996" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="280.0" width="240.6399999999999" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="240.0" width="190.07999999999998" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="320.0" width="160.8" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="400.0" width="221.27999999999994" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<text x="171.64000000000001" y="-48.4" font-size="24" fill="#0B4F6C" text-anchor="start" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">Mapa mental do capítulo 1</text>
+<text x="110.26999999999998" y="231.3" font-size="18" fill="#FFFFFF" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">🩺 CLI Healthcheck</text>
+<text x="317.68" y="70.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">📦 Importar</text>
+<text x="560.0" y="30.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">fmt</text>
+<text x="560.0" y="110.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">runtime</text>
+<text x="345.52" y="190.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">▶️ Executar main</text>
+<text x="370.31999999999994" y="310.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">🖥️ Consultar ambiente</text>
+<text x="595.04" y="270.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">SO e arquitetura</text>
+<text x="580.4" y="350.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">Versão e CPUs</text>
+<text x="360.64" y="430.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">🖨️ Exibir relatório</text>
+</svg>

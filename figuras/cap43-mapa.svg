@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -93.6 895.8399999999999 883.6" width="895.8399999999999" height="883.6">
+<rect x="-20" y="-93.6" width="895.8399999999999" height="883.6" fill="#ffffff" />
+<path d="M 370 25.0 L 500 25.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 126.73999999999998 360.0 L 310.0 50.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 389.2 225.0 L 500.0 105.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 389.2 225.0 L 500.0 185.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 389.2 225.0 L 500.0 265.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 389.2 225.0 L 500.0 345.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 253.47999999999996 385.0 L 250.0 225.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 410.0 465.0 L 500.0 425.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 410.0 465.0 L 500.0 505.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 253.47999999999996 385.0 L 250.0 465.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 370 665.0 L 500 585.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 370 665.0 L 500 665.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 370 665.0 L 500 745.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 126.73999999999998 410.0 L 310.0 640.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<ellipse cx="126.73999999999998" cy="385.0" rx="126.73999999999998" ry="25.0" fill="#0B4F6C" stroke="#0B4F6C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="0.0" width="120" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="0.0" width="355.84" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="200.0" width="139.2" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="80.0" width="330.87999999999994" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="160.0" width="325.59999999999985" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="240.0" width="120" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="320.0" width="279.3599999999999" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="440.0" width="160.0" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="400.0" width="196.16" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="480.0" width="190.07999999999998" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="640.0" width="120" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="560.0" width="144.8" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="640.0" width="120" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="720.0" width="190.07999999999996" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<text x="247.08" y="-48.4" font-size="24" fill="#0B4F6C" text-anchor="start" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">Mapa mental do capítulo 43</text>
+<text x="126.73999999999998" y="391.3" font-size="18" fill="#FFFFFF" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">Mensageria e Eventos</text>
+<text x="310.0" y="30.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">produtor</text>
+<text x="677.92" y="30.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">publica evento "pedido.criado" no</text>
+<text x="319.6" y="230.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">consumidor</text>
+<text x="665.4399999999999" y="110.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">assina tópico "pedidos.criado"</text>
+<text x="662.8" y="190.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">verifica chave de deduplicação</text>
+<text x="560.0" y="270.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">processa</text>
+<text x="639.68" y="350.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">armazena chave processada</text>
+<text x="330.0" y="470.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">deduplicação</text>
+<text x="598.08" y="430.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">mapa de chaves já</text>
+<text x="595.04" y="510.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">TTL para limpeza</text>
+<text x="309.99999999999994" y="670.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">NATS</text>
+<text x="572.4" y="590.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">broker leve</text>
+<text x="560.0" y="670.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">pub/sub</text>
+<text x="595.04" y="750.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">delivery com ack</text>
+</svg>

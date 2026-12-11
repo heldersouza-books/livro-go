@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -93.6 689.6 403.6" width="689.6" height="403.6">
+<rect x="-20" y="-93.6" width="689.6" height="403.6" fill="#ffffff" />
+<path d="M 160 145.0 L 250 25.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 419.44 105.0 L 500.0 105.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 160 145.0 L 250 105.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 459.11999999999995 185.0 L 500.0 185.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 160 145.0 L 250 185.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 370 265.0 L 500 265.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 160 145.0 L 250 265.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<ellipse cx="80.0" cy="145.0" rx="80.0" ry="25.0" fill="#0B4F6C" stroke="#0B4F6C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="0.0" width="120" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="80.0" width="169.44" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="80.0" width="120" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="160.0" width="209.11999999999995" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="160.0" width="149.60000000000002" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="240.0" width="120" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="240.0" width="120" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<text x="143.96000000000006" y="-48.4" font-size="24" fill="#0B4F6C" text-anchor="start" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">Mapa mental do capítulo 12</text>
+<text x="80.0" y="151.3" font-size="18" fill="#FFFFFF" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">catalogo</text>
+<text x="310.0" y="30.599999999999994" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">go.mod</text>
+<text x="334.72" y="110.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">internal/loja</text>
+<text x="560.0" y="110.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">loja.go</text>
+<text x="354.55999999999995" y="190.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">internal/catalogo</text>
+<text x="574.8" y="190.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">catalogo.go</text>
+<text x="310.0" y="270.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">cmd/app</text>
+<text x="560.0" y="270.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">main.go</text>
+</svg>

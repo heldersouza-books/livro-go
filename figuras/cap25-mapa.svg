@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -93.6 937.44 963.6" width="937.44" height="963.6">
+<rect x="-20" y="-93.6" width="937.44" height="963.6" fill="#ffffff" />
+<path d="M 434.48 105.0 L 500.0 25.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 434.48 105.0 L 500.0 105.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 434.48 105.0 L 500.0 185.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 80.0 400.0 L 342.24 130.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 414.64 345.0 L 500.0 265.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 414.64 345.0 L 500.0 345.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 414.64 345.0 L 500.0 425.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 160 425.0 L 250 345.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 160 425.0 L 250 505.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 160 425.0 L 250 585.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 160 425.0 L 250 665.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 80.0 450.0 L 65.0 450.0 L 65.0 720.0 L 348.08 720.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 80.0 450.0 L 65.0 450.0 L 65.0 800.0 L 377.8399999999999 800.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<ellipse cx="80.0" cy="425.0" rx="80.0" ry="25.0" fill="#0B4F6C" stroke="#0B4F6C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="80.0" width="184.48" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="0.0" width="155.2" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="80.0" width="120" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="160.0" width="285.9199999999999" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="320.0" width="164.64" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="240.0" width="155.2" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="320.0" width="397.44" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="400.0" width="167.52000000000004" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="480.0" width="281.75999999999993" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="560.0" width="340.31999999999994" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="640.0" width="279.9999999999999" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="720.0" width="196.15999999999997" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="800.0" width="255.6799999999999" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<text x="267.8800000000001" y="-48.4" font-size="24" fill="#0B4F6C" text-anchor="start" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">Mapa mental do capítulo 25</text>
+<text x="80.0" y="431.3" font-size="18" fill="#FFFFFF" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">Dockerfile</text>
+<text x="342.24" y="110.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">ESTAGIO builder</text>
+<text x="577.6" y="30.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">WORKDIR /src</text>
+<text x="560.0" y="110.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">COPY . .</text>
+<text x="642.9599999999999" y="190.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">RUN CGO_ENABLED=0 go build</text>
+<text x="332.32" y="350.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">ESTAGIO final</text>
+<text x="577.6" y="270.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">WORKDIR /app</text>
+<text x="698.72" y="350.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">COPY --from=builder /src/app /app/app</text>
+<text x="583.76" y="430.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">CMD ["./app"]</text>
+<text x="390.88" y="510.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">.dockerignore: .git, .exe</text>
+<text x="420.15999999999997" y="590.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">docker-compose.yml: servico app</text>
+<text x="389.99999999999994" y="670.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">.github/workflows/ci.yml</text>
+<text x="348.08" y="750.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">job test: go test</text>
+<text x="377.8399999999999" y="830.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">job build: docker build</text>
+</svg>

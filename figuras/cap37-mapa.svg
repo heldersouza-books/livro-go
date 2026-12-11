@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -93.6 884.4799999999999 643.6" width="884.4799999999999" height="643.6">
+<rect x="-20" y="-93.6" width="884.4799999999999" height="643.6" fill="#ffffff" />
+<path d="M 424.56 65.0 L 500.0 25.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 424.56 65.0 L 500.0 105.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 168.50000000000003 240.0 L 337.28 90.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 370 225.0 L 500 185.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 370 225.0 L 500 265.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 337.00000000000006 265.0 L 235.0 265.0 L 235.0 225.0 L 250.0 225.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 424.56 385.0 L 500.0 345.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 424.56 385.0 L 500.0 425.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 337.00000000000006 265.0 L 235.0 265.0 L 235.0 385.0 L 250.0 385.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 168.50000000000003 290.0 L 153.50000000000003 290.0 L 153.50000000000003 480.0 L 390.15999999999997 480.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<ellipse cx="168.50000000000003" cy="265.0" rx="168.50000000000003" ry="25.0" fill="#0B4F6C" stroke="#0B4F6C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="40.0" width="174.56" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="0.0" width="334.5599999999999" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="80.0" width="315.1999999999999" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="200.0" width="120" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="160.0" width="136.16" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="240.0" width="295.83999999999986" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="360.0" width="174.56" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="320.0" width="344.4799999999999" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="400.0" width="235.83999999999992" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="480.0" width="280.3199999999999" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<text x="241.4" y="-48.4" font-size="24" fill="#0B4F6C" text-anchor="start" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">Mapa mental do capítulo 37</text>
+<text x="168.50000000000003" y="271.3" font-size="18" fill="#FFFFFF" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">Diagnosticando concorrência</text>
+<text x="337.28" y="70.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">goroutine leak</text>
+<text x="667.28" y="30.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">goroutine aguarda channel nunca</text>
+<text x="657.5999999999999" y="110.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">pprof -goroutine mostra stack</text>
+<text x="310.0" y="230.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">deadlock</text>
+<text x="568.08" y="190.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">mutex A e B</text>
+<text x="647.92" y="270.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">Go detecta: "all goroutines</text>
+<text x="337.28" y="390.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">race condition</text>
+<text x="672.24" y="350.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">contador compartilhado sem mutex</text>
+<text x="617.92" y="430.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">go test -race detecta</text>
+<text x="390.15999999999997" y="510.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">ferramentas: pprof, trace</text>
+</svg>

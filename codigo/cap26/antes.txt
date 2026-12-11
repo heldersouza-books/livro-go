@@ -1,0 +1,8 @@
+goos: linux
+goarch: amd64
+pkg: servico/perfil
+cpu: AMD Ryzen 5 4600G with Radeon Graphics
+BenchmarkProcessar-12          	    2880	    401362 ns/op	 2137569 B/op	     999 allocs/op
+BenchmarkProcessarRapido-12    	  316513	      3770 ns/op	   12536 B/op	      12 allocs/op
+PASS
+ok  	servico/perfil	2.438s

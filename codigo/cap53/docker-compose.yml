@@ -1,0 +1,19 @@
+services:
+  pedidos:
+    build: ./servico-pedidos
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+  pagamento:
+    build: ./servico-pagamento
+    ports:
+      - "8081:8081"
+    environment:
+      - PORT=8081
+  estoque:
+    build: ./servico-estoque
+    ports:
+      - "8082:8082"
+    environment:
+      - PORT=8082

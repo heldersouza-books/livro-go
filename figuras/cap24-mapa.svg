@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -93.6 673.1600000000004 403.6" width="673.1600000000004" height="403.6">
+<rect x="-20" y="-93.6" width="673.1600000000004" height="403.6" fill="#ffffff" />
+<path d="M 441.5800000000002 145.0 L 235.0 145.0 L 235.0 25.0 L 250.0 25.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 441.5800000000002 145.0 L 235.0 145.0 L 235.0 105.0 L 250.0 105.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 441.5800000000002 145.0 L 235.0 145.0 L 235.0 185.0 L 250.0 185.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 441.5800000000002 145.0 L 235.0 145.0 L 235.0 265.0 L 250.0 265.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<ellipse cx="220.7900000000001" cy="145.0" rx="220.7900000000001" ry="25.0" fill="#0B4F6C" stroke="#0B4F6C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="0.0" width="315.1999999999998" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="80.0" width="276.4799999999999" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="160.0" width="257.1199999999999" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="240.0" width="238.23999999999998" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<text x="135.74000000000026" y="-48.4" font-size="24" fill="#0B4F6C" text-anchor="start" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">Mapa mental do capítulo 24</text>
+<text x="220.7900000000001" y="151.3" font-size="18" fill="#FFFFFF" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">ops &lt;subcomando&gt; [flags] [argumentos]</text>
+<text x="407.5999999999999" y="30.599999999999994" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">version        -&gt; imprime versao</text>
+<text x="388.23999999999995" y="110.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">status -&gt; SO, arquitetura</text>
+<text x="378.55999999999995" y="190.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">echo &lt;texto&gt; -&gt; imprime</text>
+<text x="369.12" y="270.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">operacao &lt;a&gt; &lt;b&gt; &lt;op&gt;</text>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -93.6 1247.52 1363.6" width="1247.52" height="1363.6">
+<rect x="-20" y="-93.6" width="1247.52" height="1363.6" fill="#ffffff" />
+<ellipse cx="124.58" cy="625.0" rx="124.58" ry="25.0" fill="#dee2e6" stroke="#495057" stroke-width="2" opacity="1.0" />
+<rect x="250" y="40.0" width="216.47999999999996" height="50" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" opacity="1.0" />
+<rect x="500" y="40.0" width="261.43999999999994" height="50" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" opacity="1.0" />
+<rect x="750" y="0.0" width="225.91999999999993" height="50" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" opacity="1.0" />
+<rect x="750" y="80.0" width="160.8" height="50" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" opacity="1.0" />
+<rect x="250" y="280.0" width="195.35999999999999" height="50" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1.0" />
+<rect x="500" y="280.0" width="186.72" height="50" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1.0" />
+<rect x="750" y="200.0" width="175.04000000000002" height="50" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1.0" />
+<rect x="1000" y="160.0" width="207.51999999999998" height="50" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1.0" />
+<rect x="1000" y="240.0" width="186.23999999999998" height="50" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1.0" />
+<rect x="750" y="320.0" width="200.47999999999996" height="50" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1.0" />
+<rect x="750" y="400.0" width="235.83999999999992" height="50" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1.0" />
+<rect x="250" y="560.0" width="237.27999999999994" height="50" rx="8" ry="8" fill="#d0bfff" stroke="#7048e8" stroke-width="2" opacity="1.0" />
+<rect x="500" y="560.0" width="216.47999999999993" height="50" rx="8" ry="8" fill="#d0bfff" stroke="#7048e8" stroke-width="2" opacity="1.0" />
+<rect x="750" y="480.0" width="175.04000000000002" height="50" rx="8" ry="8" fill="#d0bfff" stroke="#7048e8" stroke-width="2" opacity="1.0" />
+<rect x="750" y="560.0" width="135.36" height="50" rx="8" ry="8" fill="#d0bfff" stroke="#7048e8" stroke-width="2" opacity="1.0" />
+<rect x="750" y="640.0" width="155.20000000000002" height="50" rx="8" ry="8" fill="#d0bfff" stroke="#7048e8" stroke-width="2" opacity="1.0" />
+<rect x="250" y="960.0" width="226.87999999999997" height="50" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1.0" />
+<rect x="500" y="760.0" width="160.8" height="50" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1.0" />
+<rect x="750" y="720.0" width="190.55999999999997" height="50" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1.0" />
+<rect x="750" y="800.0" width="210.87999999999994" height="50" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1.0" />
+<rect x="500" y="920.0" width="121.12" height="50" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1.0" />
+<rect x="750" y="880.0" width="250.5599999999999" height="50" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1.0" />
+<rect x="750" y="960.0" width="200.95999999999995" height="50" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1.0" />
+<rect x="500" y="1080.0" width="186.23999999999998" height="50" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1.0" />
+<rect x="750" y="1040.0" width="187.2" height="50" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1.0" />
+<rect x="750" y="1120.0" width="181.11999999999998" height="50" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1.0" />
+<rect x="500" y="1200.0" width="186.72" height="50" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1.0" />
+<text x="344.32000000000005" y="-48.4" font-size="24" fill="#1e1e1e" text-anchor="start" opacity="1.0" font-family="Arial, sans-serif">Analisador de logs: fluxo de trabalho</text>
+<text x="124.58" y="631.3" font-size="18" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🧠 Analisador de Logs</text>
+<text x="358.24" y="70.59999999999995" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">📥 Ingestão de Dados</text>
+<text x="630.7199999999999" y="70.59999999999995" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🗂️ Configuração inicial</text>
+<text x="862.9599999999999" y="30.59999999999995" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🚦 Limiares de alerta</text>
+<text x="830.4" y="110.60000000000001" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🧾 Logs brutos</text>
+<text x="347.68" y="310.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">⚙️ Processamento</text>
+<text x="593.36" y="310.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🔁 Laço por linha</text>
+<text x="837.52" y="230.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🧩 ParseLogLine</text>
+<text x="1103.76" y="190.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🌐 IP, método, rota</text>
+<text x="1093.12" y="270.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🔢 Status e bytes</text>
+<text x="850.24" y="350.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">📥 Montar LogEntry</text>
+<text x="867.92" y="430.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">➕ Acumular em entries</text>
+<text x="368.64" y="590.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">📊 Análise e Agregação</text>
+<text x="608.24" y="590.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🗺️ Maps de contagem</text>
+<text x="837.52" y="510.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🔢 statusCounts</text>
+<text x="817.6800000000001" y="590.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🌐 ipCounts</text>
+<text x="827.6" y="670.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">❌ pathErrors</text>
+<text x="363.44" y="990.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">📑 Relatórios e Saída</text>
+<text x="580.4" y="790.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">📈 Status HTTP</text>
+<text x="845.28" y="750.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🔢 Ordenar chaves</text>
+<text x="855.4399999999999" y="830.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🖨️ Exibir contagem</text>
+<text x="560.56" y="950.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🏆 Top IPs</text>
+<text x="875.28" y="910.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">⬇️ Ordenar decrescente</text>
+<text x="850.48" y="990.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🖨️ Exibir ranking</text>
+<text x="593.12" y="1110.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🚨 Rotas com erro</text>
+<text x="843.6" y="1070.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">⚠️ Filtrar ≥ 400</text>
+<text x="840.56" y="1150.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🖨️ Exibir rotas</text>
+<text x="593.36" y="1230.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🏁 Fim da análise</text>
+<path d="M 761.4399999999999 65.0 L 750.0 25.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 761.4399999999999 65.0 L 750.0 105.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 466.47999999999996 65.0 L 500.0 65.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 124.58 600.0 L 358.24 90.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 925.04 225.0 L 1000.0 185.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 925.04 225.0 L 1000.0 265.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 686.72 305.0 L 750.0 225.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 686.72 305.0 L 750.0 345.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 686.72 305.0 L 750.0 425.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 445.36 305.0 L 500.0 305.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 124.58 600.0 L 347.68 330.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 716.4799999999999 585.0 L 750.0 505.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 716.4799999999999 585.0 L 750.0 585.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 716.4799999999999 585.0 L 750.0 665.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 487.28 585.0 L 500.0 585.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 249.16 625.0 L 250.0 585.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 660.8 785.0 L 750.0 745.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 660.8 785.0 L 750.0 825.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 476.88 985.0 L 500.0 785.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 621.12 945.0 L 750.0 905.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 621.12 945.0 L 750.0 985.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 476.88 985.0 L 500.0 945.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 686.24 1105.0 L 750.0 1065.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 686.24 1105.0 L 750.0 1145.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 476.88 985.0 L 500.0 1105.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 363.44 1010.0 L 593.36 1200.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 124.58 650.0 L 363.44 960.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+</svg>

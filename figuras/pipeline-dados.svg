@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -93.6 827.3599999999999 1283.6" width="827.3599999999999" height="1283.6">
+<rect x="-20" y="-93.6" width="827.3599999999999" height="1283.6" fill="#ffffff" />
+<ellipse cx="118.99999999999999" cy="585.0" rx="118.99999999999999" ry="25.0" fill="#dee2e6" stroke="#495057" stroke-width="2" opacity="1.0" />
+<rect x="250" y="40.0" width="125.44000000000001" height="50" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" opacity="1.0" />
+<rect x="500" y="0.0" width="161.28" height="50" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" opacity="1.0" />
+<rect x="500" y="80.0" width="125.44000000000001" height="50" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" opacity="1.0" />
+<rect x="250" y="240.0" width="125.92000000000002" height="50" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1.0" />
+<rect x="500" y="160.0" width="162.24" height="50" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1.0" />
+<rect x="500" y="240.0" width="191.52" height="50" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1.0" />
+<rect x="500" y="320.0" width="211.35999999999999" height="50" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1.0" />
+<rect x="250" y="440.0" width="195.35999999999999" height="50" rx="8" ry="8" fill="#d0bfff" stroke="#7048e8" stroke-width="2" opacity="1.0" />
+<rect x="500" y="400.0" width="180.64" height="50" rx="8" ry="8" fill="#d0bfff" stroke="#7048e8" stroke-width="2" opacity="1.0" />
+<rect x="500" y="480.0" width="181.11999999999998" height="50" rx="8" ry="8" fill="#d0bfff" stroke="#7048e8" stroke-width="2" opacity="1.0" />
+<rect x="250" y="640.0" width="155.20000000000002" height="50" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1.0" />
+<rect x="500" y="560.0" width="270.8799999999999" height="50" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1.0" />
+<rect x="500" y="640.0" width="251.51999999999992" height="50" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1.0" />
+<rect x="500" y="720.0" width="287.3599999999999" height="50" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1.0" />
+<rect x="250" y="840.0" width="120" height="50" rx="8" ry="8" fill="#ffc9c9" stroke="#e03131" stroke-width="2" opacity="1.0" />
+<rect x="500" y="800.0" width="210.39999999999995" height="50" rx="8" ry="8" fill="#ffc9c9" stroke="#e03131" stroke-width="2" opacity="1.0" />
+<rect x="500" y="880.0" width="230.7199999999999" height="50" rx="8" ry="8" fill="#ffc9c9" stroke="#e03131" stroke-width="2" opacity="1.0" />
+<rect x="250" y="1040.0" width="136.32000000000002" height="50" rx="8" ry="8" fill="#fcc2d7" stroke="#c2255c" stroke-width="2" opacity="1.0" />
+<rect x="500" y="960.0" width="171.2" height="50" rx="8" ry="8" fill="#fcc2d7" stroke="#c2255c" stroke-width="2" opacity="1.0" />
+<rect x="500" y="1040.0" width="191.04" height="50" rx="8" ry="8" fill="#fcc2d7" stroke="#c2255c" stroke-width="2" opacity="1.0" />
+<rect x="500" y="1120.0" width="210.39999999999995" height="50" rx="8" ry="8" fill="#fcc2d7" stroke="#c2255c" stroke-width="2" opacity="1.0" />
+<text x="273.67999999999995" y="-48.4" font-size="24" fill="#1e1e1e" text-anchor="start" opacity="1.0" font-family="Arial, sans-serif">Pipeline de dados</text>
+<text x="118.99999999999999" y="591.3" font-size="18" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🔄 Pipeline de Dados</text>
+<text x="312.72" y="70.60000000000001" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">📥 Entrada</text>
+<text x="580.64" y="30.59999999999995" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">⚙️ Data input</text>
+<text x="562.72" y="110.60000000000001" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">⚡ Trigger</text>
+<text x="312.96000000000004" y="270.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🧭 Decisão</text>
+<text x="581.12" y="190.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">↘️ Nó decisão</text>
+<text x="595.76" y="270.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">✅ Dados válidos?</text>
+<text x="605.68" y="350.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">❌ Dados inválidos?</text>
+<text x="347.68" y="470.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">⚙️ Processamento</text>
+<text x="590.3199999999999" y="430.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">📂 Parse arquivo</text>
+<text x="590.56" y="510.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🗄️ Estrutura DB</text>
+<text x="327.6" y="670.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🔀 Roteamento</text>
+<text x="635.4399999999999" y="590.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">⚖️ Roteamento automático</text>
+<text x="625.76" y="670.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">✅ Condições atendidas?</text>
+<text x="643.68" y="750.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">❌ Condições não atendidas?</text>
+<text x="310.0" y="870.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">📤 Saída</text>
+<text x="605.1999999999999" y="830.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🔔 Notificar equipe</text>
+<text x="615.3599999999999" y="910.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">✔️ Arquivar registro</text>
+<text x="318.16" y="1070.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🚨 Exceções</text>
+<text x="585.6" y="990.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">⚠️ Tratar erro</text>
+<text x="595.52" y="1070.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">👤 Revisão manual</text>
+<text x="605.1999999999999" y="1150.6" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.0" font-family="Arial, sans-serif">🔄 Atualizar status</text>
+<path d="M 375.44 65.0 L 500.0 25.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 375.44 65.0 L 500.0 105.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 118.99999999999999 560.0 L 312.72 90.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 375.92 265.0 L 500.0 185.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 375.92 265.0 L 500.0 265.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 375.92 265.0 L 500.0 345.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 118.99999999999999 560.0 L 312.96000000000004 290.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 445.36 465.0 L 500.0 425.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 445.36 465.0 L 500.0 505.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 237.99999999999997 585.0 L 250.0 465.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 405.20000000000005 665.0 L 500.0 585.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 405.20000000000005 665.0 L 500.0 665.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 405.20000000000005 665.0 L 500.0 745.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 237.99999999999997 585.0 L 250.0 665.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 370 865.0 L 500 825.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 370 865.0 L 500 905.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 118.99999999999999 610.0 L 310.0 840.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 386.32000000000005 1065.0 L 500.0 985.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 386.32000000000005 1065.0 L 500.0 1065.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 386.32000000000005 1065.0 L 500.0 1145.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+<path d="M 118.99999999999999 610.0 L 318.16 1040.0" fill="none" stroke="#1e1e1e" stroke-width="1" opacity="1.0"    />
+</svg>

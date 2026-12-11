@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -93.6 546.1599999999999 563.6" width="546.1599999999999" height="563.6">
+<rect x="-20" y="-93.6" width="546.1599999999999" height="563.6" fill="#ffffff" />
+<path d="M 175.07000000000005 200.0 L 160.07000000000005 200.0 L 160.07000000000005 50.0 L 322.4 50.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 350.1400000000001 225.0 L 235.0 225.0 L 235.0 105.0 L 250.0 105.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 350.1400000000001 225.0 L 235.0 225.0 L 235.0 185.0 L 250.0 185.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 350.1400000000001 225.0 L 235.0 225.0 L 235.0 265.0 L 250.0 265.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 350.1400000000001 225.0 L 235.0 225.0 L 235.0 345.0 L 250.0 345.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 350.1400000000001 225.0 L 235.0 225.0 L 235.0 425.0 L 250.0 425.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<ellipse cx="175.07000000000005" cy="225.0" rx="175.07000000000005" ry="25.0" fill="#0B4F6C" stroke="#0B4F6C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="0.0" width="144.8" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="80.0" width="174.56" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="160.0" width="190.07999999999996" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="240.0" width="154.72000000000003" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="320.0" width="249.59999999999988" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="400.0" width="256.1599999999999" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<text x="72.24000000000001" y="-48.4" font-size="24" fill="#0B4F6C" text-anchor="start" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">Mapa mental do capítulo 52</text>
+<text x="175.07000000000005" y="231.3" font-size="18" fill="#FFFFFF" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">Otimização guiada por profile</text>
+<text x="322.4" y="30.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">medir antes</text>
+<text x="337.28" y="110.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">coletar perfil</text>
+<text x="345.03999999999996" y="190.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">compilar com PGO</text>
+<text x="327.36" y="270.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">medir depois</text>
+<text x="374.79999999999995" y="350.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">comparar com benchstat</text>
+<text x="378.0799999999999" y="430.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">decidir se a otimização</text>
+</svg>

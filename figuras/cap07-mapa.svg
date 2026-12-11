@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -93.6 984.88 643.6" width="984.88" height="643.6">
+<rect x="-20" y="-93.6" width="984.88" height="643.6" fill="#ffffff" />
+<path d="M 385.84000000000003 25.0 L 500.0 25.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 113.41999999999999 240.0 L 317.92 50.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 405.20000000000005 145.0 L 500.0 105.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 405.20000000000005 145.0 L 500.0 185.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 226.83999999999997 265.0 L 250.0 145.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 691.04 305.0 L 750.0 265.0" fill="none" stroke="#007D9C" stroke-width="1.5" opacity="1.0" />
+<path d="M 691.04 305.0 L 750.0 345.0" fill="none" stroke="#007D9C" stroke-width="1.5" opacity="1.0" />
+<path d="M 450.47999999999996 345.0 L 500.0 305.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 450.47999999999996 345.0 L 500.0 425.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 226.83999999999997 265.0 L 250.0 345.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<path d="M 370 505.0 L 500 505.0" fill="none" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<path d="M 113.41999999999999 290.0 L 310.0 480.0" fill="none" stroke="#007D9C" stroke-width="2.5" opacity="1.0" />
+<ellipse cx="113.41999999999999" cy="265.0" rx="113.41999999999999" ry="25.0" fill="#0B4F6C" stroke="#0B4F6C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="0.0" width="135.84" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="0.0" width="175.04" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="120.0" width="155.20000000000002" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="80.0" width="139.68" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="160.0" width="174.56" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="320.0" width="200.47999999999996" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="280.0" width="191.04" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="750" y="240.0" width="194.87999999999997" height="50" rx="8" ry="8" fill="#FFFFFF" stroke="#007D9C" stroke-width="1.5" opacity="1.0" />
+<rect x="750" y="320.0" width="175.52" height="50" rx="8" ry="8" fill="#FFFFFF" stroke="#007D9C" stroke-width="1.5" opacity="1.0" />
+<rect x="500" y="400.0" width="185.44000000000003" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="250" y="480.0" width="120" height="50" rx="8" ry="8" fill="#00ADD8" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<rect x="500" y="480.0" width="180.16" height="50" rx="8" ry="8" fill="#D9F2FA" stroke="#007D9C" stroke-width="2" opacity="1.0" />
+<text x="299.0400000000001" y="-48.4" font-size="24" fill="#0B4F6C" text-anchor="start" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">Mapa mental do capítulo 7</text>
+<text x="113.41999999999999" y="271.3" font-size="18" fill="#FFFFFF" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">🔗 Gerador de Slugs</text>
+<text x="317.92" y="30.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">⌨️ Entrada</text>
+<text x="587.52" y="30.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">Receber título</text>
+<text x="327.6" y="150.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">🔤 Normalizar</text>
+<text x="569.84" y="110.60000000000001" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">Minúsculas</text>
+<text x="587.28" y="190.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">Trocar acentos</text>
+<text x="350.24" y="350.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">🔁 Percorrer runes</text>
+<text x="595.52" y="310.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">Letra ou número?</text>
+<text x="847.4399999999999" y="270.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">Sim: acrescentar</text>
+<text x="837.76" y="350.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">Não: separador</text>
+<text x="592.72" y="430.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">Hífen pendente?</text>
+<text x="310.0" y="510.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif" font-weight="700">📤 Saída</text>
+<text x="590.08" y="510.6" font-size="16" fill="#0B1F24" text-anchor="middle" opacity="1.0" font-family="Liberation Sans, Arial, sans-serif">Slug sem pontas</text>
+</svg>

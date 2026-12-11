@@ -1,0 +1,76 @@
+openapi: 3.0.0
+info:
+  title: API de Pedidos
+  version: 1.0.0
+paths:
+  /pedidos:
+    get:
+      summary: Listar pedidos com paginação por cursor
+      parameters:
+        - name: cursor
+          in: query
+          description: ID do último pedido da página anterior
+          schema: { type: integer, minimum: 0 }
+        - name: limit
+          in: query
+          schema: { type: integer, default: 10, minimum: 1, maximum: 100 }
+      responses:
+        '200':
+          description: Lista de pedidos
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  pedidos:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Pedido'
+                  nextCursor:
+                    type: integer
+                  temMais:
+                    type: boolean
+        '400':
+          description: cursor ou limit inválido
+    post:
+      summary: Criar pedido
+      parameters:
+        - name: Idempotency-Key
+          in: header
+          required: false
+          description: >
+            Chave de idempotência. Reenvios com a
+            mesma chave devolvem o resultado
+            original, sem criar outro pedido.
+          schema: { type: string }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Pedido'
+      responses:
+        '201':
+          description: Pedido criado
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Pedido'
+        '400':
+          description: JSON inválido
+components:
+  schemas:
+    Pedido:
+      type: object
+      properties:
+        id:
+          type: integer
+        cliente:
+          type: string
+        valor:
+          type: number
+        status:
+          type: string
+        criado:
+          type: string
+          format: date-time
